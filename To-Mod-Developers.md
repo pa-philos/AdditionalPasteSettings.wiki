@@ -18,19 +18,14 @@ Each of the four mapping functions receives arguments to proccess the logic of c
 `map_type_to_type - maps a TYPE name to a TYPE name`
 
 `argument 1 - LuaEntity  - source that is copying from (not nil)`
+
 `argument 2 - LuaEntity - destination to paste the settings on (not nil)`
+
 `argument 3 - LuaPlayer - player who triggered the paste`
-`argument 4 - float - item stack multiplier set in the options for that player`
 
-`function (from, to, player, multiplier)`
+`function (from, to, player)`
 
-`from - should not be modified`
-`to - can be modified`
-`player - here just for your convinience`
-`multiplier - should be multiplied by the item.stack_size in question`
-
-
-As an example, the code to subscrite to the event, register a mapping and then using it can be seen below.
+As an example, the code to subscribe to the event, register a mapping and then using it can be seen below.
 
 `local am_to_inserter = function (from, to, player, multiplier)`
   `...`
