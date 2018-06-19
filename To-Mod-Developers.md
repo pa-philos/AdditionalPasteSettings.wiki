@@ -10,8 +10,11 @@ You can register your paste settings at any given point, but, for convinience, a
 Each of the four mapping functions receives arguments to proccess the logic of copy-paste.
 
 `map_prototype_to_prototype - maps a PROTOTYPE name to a PROTOTYPE name`
+
 `map_prototype_to_type - maps a PROTOTYPE name to a TYPE name`
+
 `map_type_to_prototype - maps a TYPE name to a PROTOTYPE name`
+
 `map_type_to_type - maps a TYPE name to a TYPE name`
 
 `argument 1 - LuaEntity  - source that is copying from (not nil)`
